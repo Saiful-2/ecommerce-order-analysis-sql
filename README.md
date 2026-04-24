@@ -6,7 +6,6 @@ This project analyzes a real-world e-commerce dataset to evaluate **order trends
 
 The goal is to transform raw transactional data into **actionable business insights** that can support decision-making in logistics, operations, and customer experience.
 
----
 
 ## 🎯 Objectives
 
@@ -16,7 +15,6 @@ The goal is to transform raw transactional data into **actionable business insig
 * Identify **data limitations and business gaps**
 * Provide **data-driven recommendations**
 
----
 
 ## 🛠 Tools & Technologies
 
@@ -28,7 +26,6 @@ The goal is to transform raw transactional data into **actionable business insig
   * Date functions (`DATEDIFF`, `TIMESTAMPDIFF`, `DATE_FORMAT`)
   * Conditional logic (`CASE WHEN`)
 
----
 
 ## 🗂 Dataset
 
@@ -40,7 +37,6 @@ The goal is to transform raw transactional data into **actionable business insig
   * Order status
   * Estimated vs actual delivery dates
 
----
 
 ## 🔍 Key Analysis Performed
 
@@ -66,7 +62,6 @@ The goal is to transform raw transactional data into **actionable business insig
 * Repeat customer analysis
 * Data limitation identification
 
----
 
 ## 📌 Key Insights
 
@@ -78,7 +73,6 @@ The goal is to transform raw transactional data into **actionable business insig
 
 👉 Indicates a **highly reliable order fulfillment system**
 
----
 
 ### 📈 Order Trends
 
@@ -89,7 +83,6 @@ The goal is to transform raw transactional data into **actionable business insig
   * Incomplete data OR
   * Dataset collection ending
 
----
 
 ### 🚚 Delivery Performance
 
@@ -100,7 +93,6 @@ The goal is to transform raw transactional data into **actionable business insig
 
 👉 Logistics performance is strong but has **optimization opportunities**
 
----
 
 ### ⚙️ Operational Efficiency
 
@@ -109,9 +101,8 @@ The goal is to transform raw transactional data into **actionable business insig
 
 👉 Indicates **efficient internal processing system**
 
----
 
-### 👤 Customer Behavior (Critical Insight)
+### 👤 Customer Behavior
 
 * Repeat customers: **0**
 
@@ -122,7 +113,6 @@ The goal is to transform raw transactional data into **actionable business insig
 
 👉 Important example of **data interpretation beyond raw numbers**
 
----
 
 ## 💡 Business Recommendations
 
@@ -131,7 +121,6 @@ The goal is to transform raw transactional data into **actionable business insig
 * 📊 Investigate data inconsistency in late 2018
 * 👤 Implement proper customer tracking for retention analysis
 
----
 
 ## ⚠️ Limitations
 
@@ -139,7 +128,6 @@ The goal is to transform raw transactional data into **actionable business insig
 * Late 2018 data appears incomplete
 * Single-table analysis (no joins with customers/products)
 
----
 
 ## 📁 Project Structure
 
@@ -158,7 +146,6 @@ SQL-Ecommerce-Analysis/
 └── README.md
 ```
 
----
 
 ## 🚀 Future Improvements
 
@@ -170,7 +157,6 @@ SQL-Ecommerce-Analysis/
 * Perform **customer segmentation analysis**
 * Implement **advanced SQL (window functions, ranking)**
 
----
 
 ## 💼 Skills Demonstrated
 
