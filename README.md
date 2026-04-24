@@ -115,8 +115,6 @@ The goal is to transform raw transactional data into **actionable business insig
 
 * Repeat customers: **0**
 
-⚠ This is a **data limitation**, not a real-world behavior
-
 **Reason:**
 
 * Dataset uses **unique customer_id per order**
